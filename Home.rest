@@ -24,6 +24,7 @@ Om alles goed te laten verlopen zijn er wel 4 spelregels. Het negeren van deze s
 | Klik [hier](https://portal.azure.com/#blade/Microsoft_Azure_PIMCommon/ActivationMenuBlade/aadgroup/provider/aadgroup) en klik naast de groep<br> PIM_SUB_97_Owner op activate <br><br> _Via PIM kan je tijdelijke verhoogde<br> rechten krijgen._ | ![image.png](/.attachments/image-d4b888ce-9cfc-4ff3-875d-4b162d00f0ec.png) |
 
 
+
 ###<font color=#59B09E>1.3 Gebruik een [Cloud Shell](https://docs.microsoft.com/en-in/azure/cloud-shell/overview)
 
 
